@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProPlayer Arena - Fórum Competitivo</title>
+    <style>
+        /* Estilos Globais - Tema Escuro */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0d1117; /* Fundo bem escuro */
+            margin: 0;
+            color: #c9d1d9; /* Texto claro */
+        }
+
+        /* Cabeçalho Gamer */
+        header {
+            background-color: #161b22;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #8b5cf6; /* Detalhe em roxo neon */
+            box-shadow: 0 4px 15px rgba(139, 92, 246, 0.2);
+        }
+        .logo {
+            font-size: 1.8em;
+            font-weight: 900;
+            color: #ffffff;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .logo span {
+            color: #8b5cf6; /* Roxo Neon */
+        }
+        .search-bar {
+            padding: 10px 15px;
+            width: 350px;
+            background-color: #0d1117;
+            border: 1px solid #30363d;
+            border-radius: 4px;
+            color: white;
+            outline: none;
+        }
+        .search-bar:focus {
+            border-color: #8b5cf6;
+        }
+        .btn-login {
+            background-color: #8b5cf6;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+        .btn-login:hover {
+            background-color: #7c3aed;
+            box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+        }
+
+        /* Container Principal */
+        .container {
+            display: flex;
+            gap: 30px;
+            padding: 40px 5%;
+            max-width: 1300px;
+            margin: auto;
+        }
+        .main-content {
+            flex: 3;
+        }
+
+        /* Banner de Destaque */
+        .banner {
+            background: linear-gradient(135deg, #1f1b2e, #110e1b);
+            border: 1px solid #30363d;
+            border-left: 5px solid #00ff88; /* Verde Neon */
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .banner h1 {
+            margin-top: 0;
+            color: #ffffff;
+            font-size: 2.2em;
+        }
+        .btn-post {
+            background-color: #00ff88;
+            color: #000;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 900;
+            font-size: 1.1em;
+            margin-top: 15px;
+            text-transform: uppercase;
+        }
+
+        /* Cartões do Fórum */
+        .post-card {
+            background: #161b22;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #30363d;
+            transition: transform 0.2s;
+        }
+        .post-card:hover {
+            transform: translateY(-3px);
+            border-color: #8b5cf6;
+        }
+        .post-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+        .tags span {
+            background-color: #21262d;
+            color: #8b5cf6;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            margin-right: 8px;
+            font-weight: bold;
+            border: 1px solid #30363d;
+        }
+        .post-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            font-size: 0.9em;
+            color: #8b949e;
+        }
+
+        /* Barra Lateral */
+        .sidebar {
+            flex: 1;
+            background: #161b22;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+            height: fit-content;
+        }
+        .sidebar h3 {
+            margin-top: 0;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 15px;
+            color: #ffffff;
+            text-transform: uppercase;
+        }
+        .category-list {
+            list-style: none;
+            padding: 0;
+        }
+        .category-list li {
+            padding: 12px 0;
+            color: #8b949e;
+            cursor: pointer;
+            border-bottom: 1px solid #21262d;
+            font-weight: 500;
+        }
+        .category-list li:hover {
+            color: #00ff88;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <a href="#" class="logo">Pro<span>Arena</span></a>
+        <input type="text" class="search-bar" placeholder="Buscar táticas, times ou campeonatos...">
+        <button class="btn-login">Entrar no Lobby</button>
+    </header>
+
+    <!-- Estrutura Principal -->
+    <div class="container">
+        
+        <!-- Área Central de Tópicos -->
+        <div class="main-content">
+            
+            <!-- Banner Destaque -->
+            <div class="banner">
+                <h1>ELEVE O SEU NÍVEL NO COMPETITIVO</h1>
+                <p>Encontre sua line-up, discuta estratégias avançadas do meta e participe de campeonatos amadores e profissionais.</p>
+                <button class="btn-post">CRIAR TÓPICO / BUSCAR TIME</button>
+            </div>
+
+            <!-- Postagem 1 -->
+            <div class="post-card">
+                <div class="post-title">Buscando IGL (In-Game Leader) para time Tier 3 de Valorant</div>
+                <div class="tags">
+                    <span>#Valorant</span>
+                    <span>#Recrutamento</span>
+                    <span>#Vandal</span>
+                </div>
+                <div class="post-info">
+                    <span>Postado por <strong>FallenFan</strong> há 10 minutos</span>
+                    <span style="color: #00ff88;">3 Jogadores Interessados</span>
+                </div>
+            </div>
+
+            <!-- Postagem 2 -->
+            <div class="post-card">
+                <div class="post-title">Guia Definitivo: Controle de Wave no Topo (Patch 14.2)</div>
+                <div class="tags">
+                    <span>#LeagueOfLegends</span>
+                    <span>#Estratégia</span>
+                    <span>#TopLane</span>
+                </div>
+                <div class="post-info">
+                    <span>Postado por <strong>ChallengerBR</strong> há 2 horas</span>
+                    <span style="color: #8b5cf6;">45 Comentários</span>
+                </div>
+            </div>
+
+            <!-- Postagem 3 -->
+            <div class="post-card">
+                <div class="post-title">Discussão: O novo meta de granadas na Mirage (CS2)</div>
+                <div class="tags">
+                    <span>#CS2</span>
+                    <span>#Táticas</span>
+                    <span>#Major</span>
+                </div>
+                <div class="post-info">
+                    <span>Postado por <strong>DropaAWP</strong> há 5 horas</span>
+                    <span style="color: #8b5cf6;">128 Comentários</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Barra Lateral -->
+        <div class="sidebar">
+            <h3>Cenários (Games)</h3>
+            <ul class="category-list">
+                <li>🔫 Counter-Strike 2</li>
+                <li>🎯 Valorant</li>
+                <li>🧙‍♂️ League of Legends</li>
+                <li>🔥 Dota 2</li>
+                <li>🚗 Rocket League</li>
+                <li>🏆 Rainbow Six Siege</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
