@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevHelp - Comunidade de Programadores</title>
+    <style>
+        /* Estilos Globais */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            color: #333;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #ffffff;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .logo {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #0056b3;
+            text-decoration: none;
+        }
+        .nav-links a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+        }
+        .search-bar {
+            padding: 8px 15px;
+            width: 300px;
+            border: 1px solid #ccd1d9;
+            border-radius: 20px;
+            outline: none;
+        }
+        .btn-login {
+            background-color: #0056b3;
+            color: white;
+            padding: 8px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Container Principal */
+        .container {
+            display: flex;
+            gap: 25px;
+            padding: 30px 5%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* Área de Conteúdo (Esquerda) */
+        .main-content {
+            flex: 3;
+        }
+
+        /* Banner de Ajuda */
+        .banner {
+            background: linear-gradient(135deg, #007bff, #00d2ff);
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+        }
+        .banner h1 {
+            margin-top: 0;
+            font-size: 2em;
+        }
+        .btn-ask {
+            background-color: #00c853;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-top: 15px;
+        }
+
+        /* Cartões de Postagens */
+        .post-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .post-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            display: flex;
+            flex-direction: column;
+        }
+        .post-title {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #222;
+            margin-bottom: 10px;
+        }
+        .tags span {
+            background-color: #e9ecef;
+            color: #495057;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            margin-right: 5px;
+        }
+        .post-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            font-size: 0.9em;
+            color: #666;
+        }
+        .status-resolved {
+            color: #00c853;
+            font-weight: bold;
+        }
+        .status-open {
+            color: #ff9100;
+            font-weight: bold;
+        }
+
+        /* Barra Lateral (Direita) */
+        .sidebar {
+            flex: 1;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            height: fit-content;
+        }
+        .sidebar h3 {
+            margin-top: 0;
+            border-bottom: 2px solid #f0f4f8;
+            padding-bottom: 10px;
+            color: #333;
+        }
+        .category-list {
+            list-style: none;
+            padding: 0;
+        }
+        .category-list li {
+            padding: 8px 0;
+            color: #555;
+            cursor: pointer;
+        }
+        .category-list li:hover {
+            color: #0056b3;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-left">
+            <a href="#" class="logo">&lt;/&gt; DevHelp</a>
+            <span class="nav-links" style="margin-left: 30px;">
+                <a href="#">Início</a>
+                <a href="#">Tópicos</a>
+                <a href="#">Blog</a>
+            </span>
+        </div>
+        <input type="text" class="search-bar" placeholder="Pesquisar erros, códigos ou ideias...">
+        <button class="btn-login">Login / Cadastrar</button>
+    </header>
+
+    <div class="container">
+        
+        <div class="main-content">
+            
+            <div class="banner">
+                <h1>PRECISA DE AJUDA COM SEU CÓDIGO OU APP?</h1>
+                <p>Poste sua dúvida, erro de site, problema de programação ou ideia de aplicativo!<br>
+                A comunidade está pronta para responder e te ajudar a crescer.</p>
+                <button class="btn-ask">POSTAR DÚVIDA / PEDIR AJUDA</button>
+            </div>
+
+            <div class="post-header">
+                <h2>Últimos Tópicos & Perguntas</h2>
+            </div>
+
+            <div class="post-card">
+                <div class="post-title">Ajuda: Erro 500 no backend ao tentar salvar novo usuário</div>
+                <div class="tags">
+                    <span>#Backend</span>
+                    <span>#Erro500</span>
+                    <span>#BancoDeDados</span>
+                </div>
+                <div class="post-info">
+                    <span>Por <strong>@LeoDev</strong> há 24 minutos</span>
+                    <span class="status-open">Aberto / Respondendo (14 Respostas)</span>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-title">Problema com CSS: Alinhamento Flexbox na barra de navegação</div>
+                <div class="tags">
+                    <span>#CSS3</span>
+                    <span>#Frontend</span>
+                    <span>#Flexbox</span>
+                </div>
+                <div class="post-info">
+                    <span>Por <strong>@AnaCode</strong> há 2 horas</span>
+                    <span class="status-resolved">Resolvido (8 Respostas)</span>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-title">Ideia: App para organização de tarefas de estudos diários</div>
+                <div class="tags">
+                    <span>#Ideias</span>
+                    <span>#NovosProjetos</span>
+                    <span>#Mobile</span>
+                </div>
+                <div class="post-info">
+                    <span>Por <strong>@CarlosDev</strong> há 5 horas</span>
+                    <span class="status-resolved">Resolvido (23 Respostas)</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="sidebar">
+            <h3>Categorias Populares</h3>
+            <ul class="category-list">
+                <li>🌐 Desenvolvimento Web</li>
+                <li>📱 Aplicativos Mobile</li>
+                <li>💡 Ideias e Projetos</li>
+                <li>🐛 Resolução de Bugs</li>
+                <li>🎨 Design de Interface (UI/UX)</li>
+            </ul>
+
+            <h3 style="margin-top: 30px;">Membros Mais Ativos</h3>
+            <ul class="category-list">
+                <li>👨‍💻 @AnaCode</li>
+                <li>👨‍💻 @LeoDev</li>
+                <li>👨‍💻 @CarlosDev</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
