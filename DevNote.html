@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevNote - Developer Search Engine</title>
+    <style>
+        /* Estilos Globais - Minimalismo Extremo */
+        body {
+            font-family: 'Courier New', Courier, monospace; /* Fonte com estilo de programação */
+            background-color: #000000; /* Preto puro */
+            color: #ffffff; /* Branco puro para alto contraste */
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        /* Navegação no Topo */
+        nav {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 1px solid transparent;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            border-bottom: 1px solid #ffffff;
+        }
+
+        /* Container Central */
+        .search-container {
+            text-align: center;
+            width: 100%;
+            max-width: 700px;
+            padding: 20px;
+        }
+
+        /* Logo DevNote */
+        .logo {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 4em;
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 30px;
+            user-select: none;
+        }
+        .logo span {
+            font-weight: 300;
+            color: #888888; /* Tom de cinza para diferenciar */
+        }
+
+        /* Barra de Pesquisa */
+        .search-box {
+            position: relative;
+            width: 100%;
+        }
+        .search-input {
+            width: 100%;
+            padding: 18px 25px;
+            font-size: 1.2em;
+            background-color: #0a0a0a;
+            border: 1px solid #333333;
+            color: #ffffff;
+            border-radius: 4px;
+            outline: none;
+            box-sizing: border-box;
+            transition: 0.3s;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .search-input:focus {
+            border-color: #ffffff; /* Brilha em branco quando clica */
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+        }
+
+        /* Atalhos / Filtros Rápidos */
+        .shortcuts {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .shortcut-btn {
+            background-color: transparent;
+            color: #888888;
+            border: 1px solid #333333;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            cursor: pointer;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+        .shortcut-btn:hover {
+            color: #000000;
+            background-color: #ffffff;
+            border-color: #ffffff;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#">Fórum</a>
+        <a href="#">Docs</a>
+        <a href="#">Login</a>
+    </nav>
+
+    <div class="search-container">
+        
+        <div class="logo">Dev<span>Note</span></div>
+
+        <div class="search-box">
+            <input type="text" class="search-input" placeholder="> Digite sua pesquisa ou código de erro..." autocomplete="off">
+        </div>
+
+        <div class="shortcuts">
+            <button class="shortcut-btn">Python</button>
+            <button class="shortcut-btn">Unreal Engine 5</button>
+            <button class="shortcut-btn">Unity</button>
+            <button class="shortcut-btn">Stack Overflow</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
